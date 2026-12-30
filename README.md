@@ -6,12 +6,26 @@
   <a href="https://t.me/tensorvpn_support_bot">Поддержка</a>
 </p>
 
-**Tensor VPN** подключается по ключу из Telegram или по вашему профилю VLESS, WireGuard или AmneziaWG. Во вкладке «Кабинет» можно войти через Telegram или получить одноразовый код на почту. Для импорта своего профиля вход не требуется.
+**Tensor VPN** работает с ключами из Mini App и вашими профилями VLESS + XHTTP (TLS, HTTP/2). Для WireGuard и AmneziaWG подходит клиентский файл `.conf` с одним пиром и полным туннелем.
+
+Во вкладке «Кабинет» можно войти через Telegram или получить одноразовый код на почту. Для импорта своего профиля вход не требуется.
 
 ## Скачать приложение
 
 <!-- downloads -->
-Первый выпуск готовится. Пока можно выбрать клиент в [инструкции Mini App](https://t.me/tensorvpn_robot?startapp).
+| Платформа | Последняя версия |
+| --- | --- |
+| Android · ARM64 · APK | [Скачать](https://github.com/realHikkan/tensor-vpn/releases/latest/download/TensorVPN-Android-arm64.apk) |
+| Windows · x64 · EXE · Тестовая версия | [Скачать](https://github.com/realHikkan/tensor-vpn/releases/latest/download/TensorVPN-Windows-x64-Setup.exe) |
+
+Для iPhone и iPad выберите сторонний клиент в разделе «Как подключиться» в Mini App.
+Выпуск для macOS пока готовится.
+
+**Windows · тестовая версия.** Установка службы VPN на Windows ещё не проверена. Подписи издателя Authenticode нет, поэтому SmartScreen может показать предупреждение.
+
+Для установки нужны права администратора и Microsoft Edge WebView2 Runtime. Запустите установщик на тестовом компьютере из своей учётной записи, без подключения через RDP. Перед обновлением отключите VPN.
+
+**Android.** Откройте скачанный APK. Для обновления установите новую версию поверх прежней. Сборка поддерживает устройства ARM64. Разрешение на VPN запрашивается при первом подключении.
 <!-- /downloads -->
 
 ## Первое подключение
