@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="286" viewBox="0 0 1240 286" role="img" aria-labelledby="title">
+  <title id="title">Tensor VPN</title>
+  <defs>
+    <linearGradient id="ocean" x1="0%" y1="0%" x2="95%" y2="65%">
+      <stop stop-color="#092b8a"/><stop offset=".55" stop-color="#1755dc"/><stop offset="1" stop-color="#138aff"/>
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop stop-color="#54dfff"/><stop offset="1" stop-color="#00baff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="deep">
+      <stop stop-color="#1814b5"/><stop offset="1" stop-color="#102cde" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1240" height="286" rx="40"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <path d="M0 0H1240V286H0z" fill="url(#ocean)"/>
+    <ellipse cx="1132" cy="0" rx="444" ry="254" fill="url(#mist)"/>
+    <ellipse cx="954" cy="312" rx="316" ry="204" fill="url(#deep)" opacity=".8"/>
+    <ellipse cx="68" cy="296" rx="366" ry="250" fill="url(#mist)" opacity=".74"/>
+    <g fill="#fff" transform="translate(304 92) scale(2.4)">
+      <path d="M0 0h51l-8.2 12H8.2zM18.5 16h14v16l-7 11-7-11z"/>
+    </g>
+    <text x="458" y="177" fill="#fff" font-family="Inter,Helvetica,Arial,sans-serif" font-size="99" font-weight="700" letter-spacing="-4">Tensor VPN</text>
+  </g>
+</svg>
